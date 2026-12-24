@@ -1,3 +1,4 @@
+import net.minecraft.server.permissions.Permissions;
 package com.azure.ultimatetitles;
 
 import com.mojang.brigadier.arguments.StringArgumentType;
