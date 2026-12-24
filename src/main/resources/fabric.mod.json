@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimate_titles",
+  "version": "${version}",
+  "name": "Ultimate Titles",
+  "description": "Player titles, custom colors and server announcements.",
+  "authors": ["Azure"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.azure.ultimatetitles.UltimateTitles"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.5"
+  }
+}
