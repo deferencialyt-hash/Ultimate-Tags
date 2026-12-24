@@ -1,5 +1,6 @@
-import net.minecraft.server.permissions.Permissions;
 package com.azure.ultimatetitles;
+
+import net.minecraft.server.permissions.Permissions;
 
 import com.mojang.brigadier.arguments.StringArgumentType;
 import net.fabricmc.api.ModInitializer;
