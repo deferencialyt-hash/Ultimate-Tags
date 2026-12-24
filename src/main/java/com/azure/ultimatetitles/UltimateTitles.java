@@ -98,7 +98,7 @@ public class UltimateTitles implements ModInitializer {
     }
 
     private static boolean isAdmin(net.minecraft.commands.CommandSourceStack source) {
-        return source.permissions().hasPermission(LevelBasedPermissionSet.GAMEMASTER);
+       return source.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER);
     }
 
     private static int setOwnTitle(ServerPlayer player, String title, int color, net.minecraft.commands.CommandSourceStack source) {
